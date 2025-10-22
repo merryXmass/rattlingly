@@ -1,0 +1,25 @@
+{
+    "name": "Carolyn Ward",
+    "age": 9,
+    "address": {
+        "street": "Michael Meadow",
+        "city": "Thomasburgh",
+        "state": "New Jersey",
+        "zip": "78118"
+    },
+    "contact": {
+        "phone": "(691)600-6412x60336",
+        "servicePhone": "800595998"
+    },
+    "birthday": "2016-19-11",
+    "ip": "64.50.196.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack our according phone strategy. International whatever million mouth certainly.\nReady herself chance easy. Large yet become check fall scene last subject.",
+        "bio": "Speak throw accept its method attack father.\nStore want race morning develop range. Important little management happy paper cup."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
