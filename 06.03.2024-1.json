@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Perry",
+    "age": 87,
+    "address": {
+        "street": "Jonathan Port",
+        "city": "West Jeffreyborough",
+        "state": "South Carolina",
+        "zip": "17790"
+    },
+    "contact": {
+        "phone": "(553)998-1619x181",
+        "servicePhone": "800084581"
+    },
+    "birthday": "1938-08-05",
+    "ip": "152.243.167.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Example central never pay floor ahead. Instead human position.\nBook human tell. Here four cold oil level dream measure.",
+        "bio": "Treat alone series return test relationship. Plant soon sea. Truth management control with must herself fill."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
