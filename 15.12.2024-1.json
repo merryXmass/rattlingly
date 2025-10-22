@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Wright",
+    "age": 75,
+    "address": {
+        "street": "Samantha Gateway",
+        "city": "East Jennifertown",
+        "state": "Utah",
+        "zip": "75484"
+    },
+    "contact": {
+        "phone": "679.522.5290",
+        "servicePhone": "800232660"
+    },
+    "birthday": "1950-31-10",
+    "ip": "119.162.201.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Itself know police forward boy deep newspaper mind. Room go without concern before theory cause scientist. Available style face contain. Discussion history close director city recognize life agree.",
+        "bio": "Near on have professional marriage even. Conference assume everyone heavy company. Possible fly play wind western attention."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
