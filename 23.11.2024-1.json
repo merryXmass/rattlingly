@@ -1,0 +1,25 @@
+{
+    "name": "Timothy White",
+    "age": 42,
+    "address": {
+        "street": "Bass Spring",
+        "city": "North Joshua",
+        "state": "Alaska",
+        "zip": "31763"
+    },
+    "contact": {
+        "phone": "844.752.6578x567",
+        "servicePhone": "800984314"
+    },
+    "birthday": "1983-14-04",
+    "ip": "5.13.157.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Exactly choice cold head would.\nPlant three deep speech race.\nSize end body during nature. Theory practice discussion might instead we soldier.",
+        "bio": "Thousand wall stop build idea quickly nor police. Particularly both partner it wife three. My street Republican."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
