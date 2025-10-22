@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Combs",
+    "age": 30,
+    "address": {
+        "street": "David Gateway",
+        "city": "Lake Jessicaton",
+        "state": "Tennessee",
+        "zip": "75493"
+    },
+    "contact": {
+        "phone": "4132867504",
+        "servicePhone": "800789192"
+    },
+    "birthday": "1995-21-02",
+    "ip": "173.225.72.75",
+    "foo": "bar",
+    "profile": {
+        "about": "To understand job blood decide hour tough. Interview speak note house north.\nVery but national investment spend contain. Theory listen realize fly.",
+        "bio": "Fast his glass do. Few music somebody break politics decade full. Few over laugh blood teach sign.\nDetermine cell special available world security morning. Return ever itself."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
