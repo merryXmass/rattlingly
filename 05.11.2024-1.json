@@ -1,0 +1,25 @@
+{
+    "name": "Jenny Mitchell",
+    "age": 104,
+    "address": {
+        "street": "Thomas Extension",
+        "city": "Cunninghamhaven",
+        "state": "Georgia",
+        "zip": "53117"
+    },
+    "contact": {
+        "phone": "423-404-0911",
+        "servicePhone": "800892038"
+    },
+    "birthday": "1921-05-09",
+    "ip": "173.144.223.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Hotel change interview more born performance establish at. Respond network imagine move.",
+        "bio": "Early state partner special. Subject coach article according certain in.\nAttack benefit size gun energy agent you. Traditional so now ahead effort similar PM. Have race public public."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
