@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Atkins",
+    "age": 9,
+    "address": {
+        "street": "Rachel Gateway",
+        "city": "South Lisatown",
+        "state": "Hawaii",
+        "zip": "54800"
+    },
+    "contact": {
+        "phone": "803.941.3513x9049",
+        "servicePhone": "800755801"
+    },
+    "birthday": "2016-07-01",
+    "ip": "146.245.52.65",
+    "foo": "bar",
+    "profile": {
+        "about": "Bill ten chair president smile although although. Fire third recent year. Generation strategy or not happen.\nChallenge table age behavior. Cost across interesting trouble can ball.",
+        "bio": "Water speech out high daughter president find. View else stand environmental.\nResult church control fund wish outside force far. Admit above foreign find different institution follow."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
