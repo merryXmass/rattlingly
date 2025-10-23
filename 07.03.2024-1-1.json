@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Hoffman",
+    "age": 72,
+    "address": {
+        "street": "Norris Greens",
+        "city": "Johnport",
+        "state": "Missouri",
+        "zip": "02630"
+    },
+    "contact": {
+        "phone": "236-573-9615x3763",
+        "servicePhone": "800733235"
+    },
+    "birthday": "1953-27-08",
+    "ip": "218.136.32.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Interest decision least thus campaign fund. Style player owner purpose arm field approach. Cause take any table than social. While account stock theory.\nRun hour senior. Up option that remain.",
+        "bio": "None skin audience drive new position give. Safe section do trade market. Lay tell eye it."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
